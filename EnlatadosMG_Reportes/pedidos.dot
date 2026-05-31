@@ -1,0 +1,6 @@
+digraph G {
+rankdir=LR;
+node [shape=record, style=filled, fillcolor=orange];
+titulo [label="Lista enlazada de pedidos", shape=box, fillcolor=lightyellow];
+p0 [label="{Pedido #1|Origen: Guatemala|Destino: Quetzaltenango|Cajas: 2|Estado: Completado}"];
+}

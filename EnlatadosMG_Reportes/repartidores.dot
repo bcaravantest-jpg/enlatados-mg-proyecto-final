@@ -1,0 +1,12 @@
+digraph G {
+rankdir=LR;
+node [shape=record, style=filled, fillcolor=lightpink];
+titulo [label="Cola FIFO de repartidores", shape=box, fillcolor=lightyellow];
+r0 [label="{CUI: 1002|Kevin Garcia|Licencia: B}"];
+r0 -> r1;
+r1 [label="{CUI: 1003|Fernando Perez|Licencia: C}"];
+r1 -> r2;
+r2 [label="{CUI: 1004|Eduardo Campos|Licencia: B}"];
+r2 -> r3;
+r3 [label="{CUI: 1001|Mario Lopez|Licencia: A}"];
+}

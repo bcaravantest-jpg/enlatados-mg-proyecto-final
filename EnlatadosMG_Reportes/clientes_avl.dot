@@ -1,0 +1,12 @@
+digraph G {
+node [shape=record, style=filled, fillcolor=lightcyan];
+titulo [label="Árbol AVL de clientes - recorrido inorden", shape=box, fillcolor=lightyellow];
+rankdir=LR;
+cli0 [label="{CUI: 100|Maria Rodriguez}"];
+cli0 -> cli1;
+cli1 [label="{CUI: 200|Ana Lopez}"];
+cli1 -> cli2;
+cli2 [label="{CUI: 600|Carlos Perez}"];
+cli2 -> cli3;
+cli3 [label="{CUI: 700|Adolfo Hitler}"];
+}

@@ -1,0 +1,10 @@
+digraph G {
+rankdir=LR;
+node [shape=record, style=filled, fillcolor=lightblue];
+titulo [label="Lista enlazada de usuarios", shape=box, fillcolor=lightyellow];
+u0 [label="{ID: 1|Nombre: Admin Principal}"];
+u0 -> u1;
+u1 [label="{ID: 2|Nombre: Bryan Caravantes}"];
+u1 -> u2;
+u2 [label="{ID: 3|Nombre: Sebastián Ramírez}"];
+}

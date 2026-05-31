@@ -1,0 +1,34 @@
+# Node / Expo
+node_modules/
+.expo/
+dist/
+web-build/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Android build
+enlatados-mg-app/android/.gradle/
+enlatados-mg-app/android/build/
+enlatados-mg-app/android/app/build/
+*.apk
+*.aab
+
+# Java / Maven
+target/
+*.class
+
+# IDE
+.vscode/
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Local SDK
+local.properties

@@ -1,0 +1,12 @@
+digraph G {
+rankdir=LR;
+node [shape=record, style=filled, fillcolor=lightgray];
+titulo [label="Cola FIFO de vehículos", shape=box, fillcolor=lightyellow];
+v0 [label="{Placa: P002DEF|Nissan Frontier|Gris}"];
+v0 -> v1;
+v1 [label="{Placa: P003GHI|Mazda BT-50|Rojo}"];
+v1 -> v2;
+v2 [label="{Placa: P634JKN|Mitsubishi  Outlander|Rojo}"];
+v2 -> v3;
+v3 [label="{Placa: P001ABC|Toyota Hilux|Blanco}"];
+}

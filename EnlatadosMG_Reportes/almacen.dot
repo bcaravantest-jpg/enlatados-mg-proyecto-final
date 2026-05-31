@@ -1,0 +1,10 @@
+digraph G {
+rankdir=TB;
+node [shape=record, style=filled, fillcolor=lightgreen];
+titulo [label="Pila de cajas LIFO", shape=box, fillcolor=lightyellow];
+c0 [label="{Caja 3|Fecha: 2026-05-30T17:06:55.655494400}"];
+c0 -> c1;
+c1 [label="{Caja 2|Fecha: 2026-05-30T17:06:55.655494400}"];
+c1 -> c2;
+c2 [label="{Caja 1|Fecha: 2026-05-30T17:06:55.655494400}"];
+}
